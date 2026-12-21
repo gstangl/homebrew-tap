@@ -2,8 +2,8 @@
 class GroundworksNudge < Formula
   desc "Prompt your local coding agent from the running web app"
   homepage "https://github.com/gstangl/nudge-extension"
-  url "https://github.com/gstangl/nudge-extension/releases/download/v1.0.0-beta.11/groundworks-nudge-1.0.0-beta.11.tgz"
-  sha256 "910ef1bf5e39832d2bf2216243ea6f1f0b476ae72824a2edc58e007ac4ae0e58"
+  url "https://github.com/gstangl/nudge-extension/releases/download/v1.0.0-beta.12/groundworks-nudge-1.0.0-beta.12.tgz"
+  sha256 "5b459cfe455d2fb1a2ae527f74e10846713c7a75479e26179f2b3bba8f13f90b"
   license "MIT"
 
   livecheck do
