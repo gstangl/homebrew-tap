@@ -2,8 +2,8 @@
 class Groundworks < Formula
   desc "Lean kit and CLI for agentic software engineering"
   homepage "https://github.com/gstangl/groundworks"
-  url "https://github.com/gstangl/groundworks/releases/download/v1.2.0/gstangl-groundworks-1.2.0.tgz"
-  sha256 "f864e578864b99a738442ac66ad4ef9d93a2a19a380b3bd8f6c2d6162c9369b1"
+  url "https://github.com/gstangl/groundworks/releases/download/v1.3.0/gstangl-groundworks-1.3.0.tgz"
+  sha256 "a71442d3bacad9c570fe61736424d8014f1f630fc9db0dbaf2487426a1196544"
   license "MIT"
 
   livecheck do
